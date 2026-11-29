@@ -1,3 +1,10 @@
+## [1.35.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.34.0...v1.35.0) (2026-11-29)
+
+
+### ✨ Features ✨
+
+* zinc 1.50.0 (freeze option B bridge) ([0732160](https://github.com/AtomiCloud/alcohol.carbon/commit/0732160204220a7567588f1b7f7bae8e340f8d4d))
+
 ## [1.34.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.33.1...v1.34.0) (2026-11-27)
 
 
