@@ -1,3 +1,10 @@
+## [1.36.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.35.0...v1.36.0) (2026-11-29)
+
+
+### ✨ Features ✨
+
+* zinc 1.51.0 (activate freeze policy starter-weekly-v1) ([65bb0c6](https://github.com/AtomiCloud/alcohol.carbon/commit/65bb0c69e1e4bdffd111f65aafba4596a9f9e8d3))
+
 ## [1.35.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.34.0...v1.35.0) (2026-11-29)
 
 
