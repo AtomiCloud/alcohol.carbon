@@ -1,3 +1,10 @@
+## [1.37.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.36.0...v1.37.0) (2026-11-29)
+
+
+### ✨ Features ✨
+
+* zinc 1.52.0 (circle today and perfect week API) ([f287979](https://github.com/AtomiCloud/alcohol.carbon/commit/f287979ece7e16275e28551b061f0bad6bbcdf5a))
+
 ## [1.36.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.35.0...v1.36.0) (2026-11-29)
 
 
