@@ -1,3 +1,10 @@
+## [1.38.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.37.0...v1.38.0) (2026-12-01)
+
+
+### ✨ Features ✨
+
+* zinc 1.53.0 (pichu renewals, lapsed-plan fix, consent status) ([3aa9f55](https://github.com/AtomiCloud/alcohol.carbon/commit/3aa9f55a55fc94165ef43d64e206c24b15fcf391))
+
 ## [1.37.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.36.0...v1.37.0) (2026-11-29)
 
 
