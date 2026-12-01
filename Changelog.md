@@ -1,3 +1,10 @@
+## [1.39.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.38.0...v1.39.0) (2026-12-01)
+
+
+### ✨ Features ✨
+
+* zinc 1.56.0 (plan features, habit pause on downgrade, subscription history, renewal key fix) ([a08c673](https://github.com/AtomiCloud/alcohol.carbon/commit/a08c6731f411dda75614db91f2c01de3f9c36c9d))
+
 ## [1.38.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.37.0...v1.38.0) (2026-12-01)
 
 
