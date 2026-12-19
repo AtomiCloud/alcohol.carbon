@@ -1,3 +1,10 @@
+## [1.40.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.39.0...v1.40.0) (2026-12-19)
+
+
+### ✨ Features ✨
+
+* zinc 1.56.1 (habit first day in the overview) ([6f65902](https://github.com/AtomiCloud/alcohol.carbon/commit/6f65902d11694b05fe1dcf6102a21fab0bb0d0df))
+
 ## [1.39.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.38.0...v1.39.0) (2026-12-01)
 
 
