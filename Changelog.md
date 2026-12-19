@@ -1,3 +1,10 @@
+## [1.41.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.40.0...v1.41.0) (2026-12-19)
+
+
+### ✨ Features ✨
+
+* zinc 1.57.0 (habit picture key) ([c611044](https://github.com/AtomiCloud/alcohol.carbon/commit/c611044941192bc8edbb98bcfa5b8e73dea878fd))
+
 ## [1.40.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.39.0...v1.40.0) (2026-12-19)
 
 
