@@ -1,3 +1,10 @@
+## [1.43.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.42.0...v1.43.0) (2026-12-20)
+
+
+### ✨ Features ✨
+
+* zinc 1.58.0 (Sign in with Apple token revoke) ([0565341](https://github.com/AtomiCloud/alcohol.carbon/commit/056534108fd89ee20b22adf7c3aa4df463e87f9e))
+
 ## [1.42.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.41.1...v1.42.0) (2026-12-20)
 
 
