@@ -1,3 +1,15 @@
+## [1.42.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.41.1...v1.42.0) (2026-12-20)
+
+
+### ✨ Features ✨
+
+* lithium v1.6.0 (Logto fork 1.46.0) ([5a64fb1](https://github.com/AtomiCloud/alcohol.carbon/commit/5a64fb1c77e6fa58a999568f14ce2e9ed7ebdda5))
+
+
+### 🐛 Bug Fixes 🐛
+
+* document lithium.maindb.enable in chart README ([6afb9c7](https://github.com/AtomiCloud/alcohol.carbon/commit/6afb9c7f3c395c7765a4930b966bf9c4f4deaf2e))
+
 ## [1.41.1](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.41.0...v1.41.1) (2026-12-19)
 
 
