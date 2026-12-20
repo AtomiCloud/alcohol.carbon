@@ -4,6 +4,6 @@ dependencies:
   version: v1.57.1
 - name: aldehyde-lithium
   repository: oci://ghcr.io/atomicloud/aldehyde.lithium
-  version: v1.1.1
-digest: sha256:22532c4556a42dd65a0b7bd3761a098859b365d19e25662a98d2056e69bed1c7
-generated: "2026-12-19T12:32:37.982790896Z"
+  version: v1.6.0
+digest: sha256:4984188e7a5c4ffd7f8ce41c0feb6d6009daf92346bdd7303ae63b6d62915891
+generated: "2026-12-20T06:02:54.771242345Z"

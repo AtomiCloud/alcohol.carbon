@@ -72,6 +72,11 @@ lithium:
         memory: 512Mi
         cpu: 250m
 
+  # Logto uses the external DB_URL (Neon). The chart's bundled Postgres has no
+  # enable default, so Helm would deploy it unless this is set.
+  maindb:
+    enable: false
+
   app:
     endpoint: "https://api.lithium.alcohol.lapras.cluster.atomi.cloud"
     adminEndpoint: "https://admin.lithium.alcohol.lapras.atomi.cloud"
