@@ -45,6 +45,7 @@ Root Chart for Project Alcohol
 | lithium.maincache.resources.requests.cpu | string | `"100m"` |  |
 | lithium.maincache.resources.requests.memory | string | `"256Mi"` |  |
 | lithium.maincache.storage.enabled | bool | `false` |  |
+| lithium.maindb.enable | bool | `false` |  |
 | lithium.replicaCount | int | `2` |  |
 | lithium.resources.limits.cpu | int | `1` |  |
 | lithium.resources.limits.memory | string | `"1Gi"` |  |
