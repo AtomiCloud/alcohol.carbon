@@ -1,3 +1,10 @@
+## [1.45.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.44.0...v1.45.0) (2026-12-21)
+
+
+### ✨ Features ✨
+
+* zinc 1.60.0 (friend quests phase 1) ([84a110b](https://github.com/AtomiCloud/alcohol.carbon/commit/84a110b45bb6089714b46873268a5a8336fdb6ad))
+
 ## [1.44.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.43.0...v1.44.0) (2026-12-21)
 
 
