@@ -1,3 +1,10 @@
+## [1.45.1](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.45.0...v1.45.1) (2026-12-21)
+
+
+### 🐛 Bug Fixes 🐛
+
+* zinc 1.60.1 (friend quest habit fields) ([a8c7b63](https://github.com/AtomiCloud/alcohol.carbon/commit/a8c7b6374a49d11c3d79828c20bc66fc247f4c2c))
+
 ## [1.45.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.44.0...v1.45.0) (2026-12-21)
 
 
