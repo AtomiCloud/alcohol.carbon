@@ -1,3 +1,10 @@
+## [1.44.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.43.0...v1.44.0) (2026-12-21)
+
+
+### ✨ Features ✨
+
+* zinc 1.59.0 (visit streak) ([40fda54](https://github.com/AtomiCloud/alcohol.carbon/commit/40fda546bd5764bef90fb1e7f327106baae7f368))
+
 ## [1.43.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.42.0...v1.43.0) (2026-12-20)
 
 
