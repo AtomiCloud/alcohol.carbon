@@ -1,3 +1,10 @@
+## [1.45.4](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.45.3...v1.45.4) (2026-12-22)
+
+
+### 🐛 Bug Fixes 🐛
+
+* zinc 1.61.0 (habit limits 5 and 15) ([243d2e3](https://github.com/AtomiCloud/alcohol.carbon/commit/243d2e32662fe986da00160e352f1a9ea04656bc))
+
 ## [1.45.3](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.45.2...v1.45.3) (2026-12-22)
 
 
