@@ -1,3 +1,10 @@
+## [1.45.2](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.45.1...v1.45.2) (2026-12-22)
+
+
+### 🐛 Bug Fixes 🐛
+
+* pichu logto fork build bd9b305 (seal loader, sky colours) ([9a5aac6](https://github.com/AtomiCloud/alcohol.carbon/commit/9a5aac64a935f7f2fb80e070d5893e85cf10e041))
+
 ## [1.45.1](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.45.0...v1.45.1) (2026-12-21)
 
 
