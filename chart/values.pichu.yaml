@@ -10,6 +10,11 @@ lithium:
   tags:
     <<: *tags
 
+  image:
+    # Fork build with the seal loader, sky colours and test account (aldehyde.logto bd9b305).
+    tag: 1.46.0-atomi.bd9b30560a07688e655648ae7040abf8bfae535d
+    alterationTarget: 1.46.0
+
   bromine:
     serviceTree:
       <<: *serviceTree
