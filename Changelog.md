@@ -1,3 +1,10 @@
+## [1.45.5](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.45.4...v1.45.5) (2026-12-22)
+
+
+### 🐛 Bug Fixes 🐛
+
+* zinc 1.62.1 (store billing) ([#59](https://github.com/AtomiCloud/alcohol.carbon/issues/59)) ([90bf567](https://github.com/AtomiCloud/alcohol.carbon/commit/90bf567853e84966053f25be65deaa186e55cc4c))
+
 ## [1.45.4](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.45.3...v1.45.4) (2026-12-22)
 
 
