@@ -1,3 +1,10 @@
+## [1.45.3](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.45.2...v1.45.3) (2026-12-22)
+
+
+### 🐛 Bug Fixes 🐛
+
+* roll pichu logto back to fork build 1.46.0 (9b530c4) ([04512b4](https://github.com/AtomiCloud/alcohol.carbon/commit/04512b4d32e4966d81e79250786f869e49cef272))
+
 ## [1.45.2](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.45.1...v1.45.2) (2026-12-22)
 
 
