@@ -10,6 +10,11 @@ lithium:
   tags:
     <<: *tags
 
+  image:
+    # Fork build of Logto 1.47.0 with the Wisp loader (aldehyde.logto 0e7ec7f).
+    tag: 1.47.0-atomi.0e7ec7f2e2278a03fcf50f27bff4fbce28fce76d
+    alterationTarget: 1.47.0
+
   bromine:
     serviceTree:
       <<: *serviceTree
@@ -43,6 +48,8 @@ lithium:
   app:
     endpoint: "https://api.lithium.alcohol.pichu.cluster.atomi.cloud"
     adminEndpoint: "https://admin.lithium.alcohol.pichu.atomi.cloud"
+    # Wisp on loading pages, a butterfly on busy buttons.
+    experienceBrand: lazytax
 
 zinc:
   serviceTree:
