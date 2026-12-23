@@ -11,8 +11,8 @@ lithium:
     <<: *tags
 
   image:
-    # Fork build of Logto 1.47.0 with the Wisp loader (aldehyde.logto 0e7ec7f).
-    tag: 1.47.0-atomi.0e7ec7f2e2278a03fcf50f27bff4fbce28fce76d
+    # Fork build of Logto 1.47.0 with the Wisp loader (aldehyde.logto 2012f7a).
+    tag: 1.47.0-atomi.2012f7aef8e9fde6d29c2d2c9a231e77a3f4eeee
     alterationTarget: 1.47.0
 
   bromine:
