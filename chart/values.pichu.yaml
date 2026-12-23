@@ -11,8 +11,8 @@ lithium:
     <<: *tags
 
   image:
-    # Fork build of Logto 1.47.0 with the Wisp loader (aldehyde.logto 2012f7a).
-    tag: 1.47.0-atomi.2012f7aef8e9fde6d29c2d2c9a231e77a3f4eeee
+    # Fork build of Logto 1.47.0: Google client ID list and a loading screen per app (aldehyde.logto c064111).
+    tag: 1.47.0-atomi.c06411161aac2429a31408127d399c62494c9aeb
     alterationTarget: 1.47.0
 
   bromine:
