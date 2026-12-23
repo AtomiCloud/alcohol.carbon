@@ -1,3 +1,10 @@
+## [1.45.7](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.45.6...v1.45.7) (2026-12-23)
+
+
+### 🐛 Bug Fixes 🐛
+
+* pichu logto with google client ids and a loading screen per app ([14700e1](https://github.com/AtomiCloud/alcohol.carbon/commit/14700e1bc62a7ea6ae38b857dfd6e2fde40a8319))
+
 ## [1.45.6](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.45.5...v1.45.6) (2026-12-23)
 
 
