@@ -1,3 +1,11 @@
+## [1.45.6](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.45.5...v1.45.6) (2026-12-23)
+
+
+### 🐛 Bug Fixes 🐛
+
+* pichu logto 1.47.0 with the wisp loader ([25fc4b3](https://github.com/AtomiCloud/alcohol.carbon/commit/25fc4b37a9dfefaee711cbac08ad2cb7ecc8435c))
+* use the logto build that also takes many apple app ids ([55a3469](https://github.com/AtomiCloud/alcohol.carbon/commit/55a3469a482c9b8354f9b320329442a2937017d0))
+
 ## [1.45.5](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.45.4...v1.45.5) (2026-12-22)
 
 
