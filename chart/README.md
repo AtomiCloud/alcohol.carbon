@@ -8,7 +8,7 @@ Root Chart for Project Alcohol
 
 | Repository | Name | Version |
 |------------|------|---------|
-| oci://ghcr.io/atomicloud/alcohol.zinc | zinc(root-chart) | v1.63.0 |
+| oci://ghcr.io/atomicloud/alcohol.zinc | zinc(root-chart) | v1.65.0 |
 | oci://ghcr.io/atomicloud/aldehyde.lithium | lithium(aldehyde-lithium) | v1.8.0 |
 
 ## Values
