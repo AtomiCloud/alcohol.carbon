@@ -1,3 +1,10 @@
+## [1.45.8](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.45.7...v1.45.8) (2026-12-24)
+
+
+### 🐛 Bug Fixes 🐛
+
+* zinc 1.63.0 (Strava done push) ([#64](https://github.com/AtomiCloud/alcohol.carbon/issues/64)) ([731e828](https://github.com/AtomiCloud/alcohol.carbon/commit/731e828f55389fa55f6d7dd705a73c0b338a1faa))
+
 ## [1.45.7](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.45.6...v1.45.7) (2026-12-23)
 
 
