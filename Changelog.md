@@ -1,3 +1,10 @@
+## [1.45.10](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.45.9...v1.45.10) (2026-12-26)
+
+
+### 🐛 Bug Fixes 🐛
+
+* zinc 1.65.1 (vacation keeps visit streak, no API sync hook) ([#68](https://github.com/AtomiCloud/alcohol.carbon/issues/68)) ([7e84c67](https://github.com/AtomiCloud/alcohol.carbon/commit/7e84c673afacf34e5428d964ed5e0c72dab09fb4))
+
 ## [1.45.9](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.45.8...v1.45.9) (2026-12-24)
 
 
