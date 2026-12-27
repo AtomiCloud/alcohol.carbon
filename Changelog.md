@@ -1,3 +1,10 @@
+## [1.47.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.46.0...v1.47.0) (2026-12-27)
+
+
+### ✨ Features ✨
+
+* zinc 1.67.0 (ask friends to join a quest) ([bab64c4](https://github.com/AtomiCloud/alcohol.carbon/commit/bab64c4dfb1256f479e0d1da7b1a09da2b9c1270))
+
 ## [1.46.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.45.10...v1.46.0) (2026-12-27)
 
 
