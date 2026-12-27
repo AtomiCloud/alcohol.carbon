@@ -1,3 +1,10 @@
+## [1.48.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.47.0...v1.48.0) (2026-12-27)
+
+
+### ✨ Features ✨
+
+* zinc 1.68.0 (grace days switch for quests) ([1b80582](https://github.com/AtomiCloud/alcohol.carbon/commit/1b8058241f48551ab10cec987ee4383138671a95))
+
 ## [1.47.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.46.0...v1.47.0) (2026-12-27)
 
 
