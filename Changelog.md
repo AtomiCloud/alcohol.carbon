@@ -1,3 +1,11 @@
+## [1.50.1](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.50.0...v1.50.1) (2026-12-28)
+
+
+### 🐛 Bug Fixes 🐛
+
+* lock zinc v1.71.0 ([1cfe88c](https://github.com/AtomiCloud/alcohol.carbon/commit/1cfe88c7c726c9979b27dac7110533f2e512c782))
+* zinc v1.71.0 (quest goal units) ([2418d1c](https://github.com/AtomiCloud/alcohol.carbon/commit/2418d1cb1c2c1142b1a7cc018a44fb848901f739))
+
 ## [1.50.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.49.0...v1.50.0) (2026-12-28)
 
 
