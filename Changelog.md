@@ -1,3 +1,10 @@
+## [1.50.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.49.0...v1.50.0) (2026-12-28)
+
+
+### ✨ Features ✨
+
+* zinc 1.70.0 (quest share link host per landscape) ([52bc49d](https://github.com/AtomiCloud/alcohol.carbon/commit/52bc49ddfdc6996244ceced6fd58bb019a47ecfa))
+
 ## [1.49.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.48.0...v1.49.0) (2026-12-28)
 
 
