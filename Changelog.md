@@ -1,3 +1,10 @@
+## [1.49.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.48.0...v1.49.0) (2026-12-28)
+
+
+### ✨ Features ✨
+
+* zinc 1.69.0 (quest uses any habit name and picture) ([e4ed436](https://github.com/AtomiCloud/alcohol.carbon/commit/e4ed4365cc8a5b8c86ded705146c2ef4315af438))
+
 ## [1.48.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.47.0...v1.48.0) (2026-12-27)
 
 
