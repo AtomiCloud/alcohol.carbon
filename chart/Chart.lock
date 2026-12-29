@@ -1,9 +1,9 @@
 dependencies:
 - name: root-chart
   repository: oci://ghcr.io/atomicloud/alcohol.zinc
-  version: v1.72.0
+  version: v1.73.0
 - name: aldehyde-lithium
   repository: oci://ghcr.io/atomicloud/aldehyde.lithium
   version: v1.8.0
-digest: sha256:efa91f5122f2876f31359b8d6629ae72c07920af61d52114f6342b353f6a13cb
-generated: "2026-12-29T07:49:09.600673096Z"
+digest: sha256:a8d74ff26ee69cf56554e2228b537d46f185ffaee3d0d439a9a5212a1d8519e6
+generated: "2026-12-29T08:38:42.716077735Z"
