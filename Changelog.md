@@ -1,3 +1,10 @@
+## [1.50.5](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.50.4...v1.50.5) (2026-12-29)
+
+
+### 🐛 Bug Fixes 🐛
+
+* zinc v1.73.3 (FileTooLarge sends file_too_large) ([ad19484](https://github.com/AtomiCloud/alcohol.carbon/commit/ad19484811804379912327b94f8d778555776b25))
+
 ## [1.50.4](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.50.3...v1.50.4) (2026-12-29)
 
 
