@@ -1,3 +1,10 @@
+## [1.50.6](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.50.5...v1.50.6) (2026-12-29)
+
+
+### 🐛 Bug Fixes 🐛
+
+* zinc v1.73.4 (/error-info works again) ([0399817](https://github.com/AtomiCloud/alcohol.carbon/commit/03998172fc3eafa2a685b8f11343694c7f6cce88))
+
 ## [1.50.5](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.50.4...v1.50.5) (2026-12-29)
 
 
