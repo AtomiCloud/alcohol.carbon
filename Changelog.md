@@ -1,3 +1,10 @@
+## [1.50.4](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.50.3...v1.50.4) (2026-12-29)
+
+
+### 🐛 Bug Fixes 🐛
+
+* zinc v1.73.2 (push claim tokens, default quest name, API check) ([442393b](https://github.com/AtomiCloud/alcohol.carbon/commit/442393b6dda0b01783701760f831d65cc8a7b008))
+
 ## [1.50.3](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.50.2...v1.50.3) (2026-12-29)
 
 
