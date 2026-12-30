@@ -1,3 +1,10 @@
+## [1.51.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.50.6...v1.51.0) (2026-12-30)
+
+
+### ✨ Features ✨
+
+* **zinc:** bump to v1.74.0 ([4619791](https://github.com/AtomiCloud/alcohol.carbon/commit/4619791fde256788bf88ec6e5cf6e204cea150a3)), closes [#172](https://github.com/AtomiCloud/alcohol.carbon/issues/172)
+
 ## [1.50.6](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.50.5...v1.50.6) (2026-12-29)
 
 
