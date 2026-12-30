@@ -1,3 +1,10 @@
+## [1.52.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.51.0...v1.52.0) (2026-12-30)
+
+
+### ✨ Features ✨
+
+* **zinc:** bump to v1.75.0 (money stakes switch, off by default) ([d8344ad](https://github.com/AtomiCloud/alcohol.carbon/commit/d8344ad23ab81a26dfb8a83edbd45fc7e9d98322))
+
 ## [1.51.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.50.6...v1.51.0) (2026-12-30)
 
 
