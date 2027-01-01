@@ -1,3 +1,10 @@
+## [1.53.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.52.0...v1.53.0) (2027-01-01)
+
+
+### ✨ Features ✨
+
+* **zinc:** bump to v1.76.0 (silent faces push for quest widgets) ([8ff92ad](https://github.com/AtomiCloud/alcohol.carbon/commit/8ff92ad9cd4c066254768326f15457ca33ead06e))
+
 ## [1.52.0](https://github.com/AtomiCloud/alcohol.carbon/compare/v1.51.0...v1.52.0) (2026-12-30)
 
 
